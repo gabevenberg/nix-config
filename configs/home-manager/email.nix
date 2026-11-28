@@ -10,6 +10,7 @@
 
   programs.aerc = {
     enable = true;
+    package = pkgs.aerc.override {withNotmuch = false;};
     extraConfig = {
       general.unsafe-accounts-conf = true;
       viewer = {

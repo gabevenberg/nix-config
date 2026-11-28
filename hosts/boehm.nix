@@ -69,7 +69,7 @@ inputs.nixpkgs.lib.nixosSystem {
             ../configs/home-manager/common.nix
             ../configs/home-manager/secrets.nix
             ../configs/home-manager/email.nix
-            ../configs/home-manager/radicale.nix
+            ../configs/home-manager/pimsync.nix
             ../configs/home-manager/senpai-irc.nix
             ../configs/home-manager/ntfy.nix
           ];
