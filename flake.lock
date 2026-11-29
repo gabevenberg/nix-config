@@ -189,10 +189,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1795094850,
-        "narHash": "sha256-f0yoDO8VlROp+1o6uf54VvJckYNLcKvmAz/P1aaMtT0=",
+        "lastModified": 1795950515,
+        "narHash": "sha256-L+hD23KZyg6lHxgKJzp9YSCaUdp+eCMnmlhE+CWF4Yo=",
         "ref": "refs/heads/main",
-        "rev": "30956aa0ad7f8935091f8b3c5745a6d43d2fe94a",
+        "rev": "47b2f65841a91fd87c233c9e87309a5e10b76462",
         "shallow": true,
         "type": "git",
         "url": "ssh://forgejo@git.venberg.xyz:2222/Gabe/nix-secrets.git"
