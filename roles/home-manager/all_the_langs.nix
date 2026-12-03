@@ -21,6 +21,7 @@
         ]))
       # steel
       rustup
+      rust-script
       ruff
       uv
       python3
