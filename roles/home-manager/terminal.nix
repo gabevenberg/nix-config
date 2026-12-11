@@ -8,18 +8,8 @@
   ];
 
   home.packages = with pkgs; [
-    ripgrep-all
-    hyperfine
-    fclones
     libqalculate
-    f2
     clock-rs
-    hexyl
-    caligula
-    hurl
-    rgx
-    tokei
-    doggo
     #TODO! move this to graphics module? This provides a drag and drop interface from the CLI.
     ripdrag
   ];

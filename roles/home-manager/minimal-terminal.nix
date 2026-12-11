@@ -1,5 +1,4 @@
 {
-  config,
   pkgs,
   lib,
   ...
@@ -25,7 +24,6 @@
       duf
       fd
       sd
-      trippy
       file
       ripgrep
       curl
@@ -55,6 +53,7 @@
   home.sessionPath = [
     "$HOME/.nix-profile/bin/"
     "$HOME/.local/bin/"
+    "$HOME/scripts/bin"
     "$HOME/.cargo/bin/"
     "/opt/"
   ];

@@ -17,6 +17,7 @@ in {
         "$hostname"
         "[](bg:color_orange fg:color_red)"
         "\${env_var.SHPOOL_SESSION_NAME}"
+        "\${env_var.NIX_SHELL_LEVEL}"
         "$container"
         "[](bg:color_yellow fg:color_orange)"
         "$directory"
@@ -78,6 +79,12 @@ in {
       env_var.SHPOOL_SESSION_NAME = {
         disabled = false;
         symbol = "🌊";
+        format = "[$symbol$env_value ]($style)";
+        style = "bg:color_orange fg:color_orange_fg";
+      };
+      env_var.NIX_SHELL_LEVEL = {
+        disabled = false;
+        symbol = "❄️";
         format = "[$symbol$env_value ]($style)";
         style = "bg:color_orange fg:color_orange_fg";
       };
