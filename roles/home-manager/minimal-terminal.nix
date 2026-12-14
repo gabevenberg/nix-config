@@ -29,6 +29,10 @@
       curl
       rsync
       jaq
+      (pkgs.runCommand "jaq-as-jq" {} ''
+        mkdir -p "$out/bin"
+        ln -s "${lib.getExe pkgs.jaq}" "$out/bin/jq"
+      '')
       tailcat
     ]
     ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [sshfs];
